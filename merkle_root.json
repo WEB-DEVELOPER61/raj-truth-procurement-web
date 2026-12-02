@@ -5,7 +5,7 @@
     "leaf_prefix": "0x00",
     "node_prefix": "0x01"
   },
-  "sealed_at_utc": "2026-12-01T13:20:41.493613+00:00",
+  "sealed_at_utc": "2026-12-02T19:26:15.812385+00:00",
   "total_records": 24325,
   "tree_floors": 15,
   "master_merkle_root": "cebe7b1b0db2b50cf940002b4435c010005da83e649fcddebd85a318cb9801fc"
